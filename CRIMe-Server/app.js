@@ -50,10 +50,10 @@ app.use(express.json());
 app.use(cookieParser())
 
 // General protection — all routes
-const generalLimiter = rateLimit({
-  windowMs: 15 * 60 * 1000,
-  max: 100
-});
+// const generalLimiter = rateLimit({
+//   windowMs: 15 * 60 * 1000,
+//   max: 1000
+// });
 app.use(generalLimiter);
 
 
