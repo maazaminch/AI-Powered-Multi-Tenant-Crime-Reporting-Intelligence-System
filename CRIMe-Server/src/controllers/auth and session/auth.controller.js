@@ -686,19 +686,15 @@ class authController {
 
     const accessCookieOptions = {
         httpOnly: true,
-        secure: process.env.NODE_ENV === "production",
-        sameSite: process.env.NODE_ENV === "production"
-            ? "none"
-            : "lax",
+        secure: process.env.NODE_ENV === "production" ? true : false,
+        sameSite: process.env.NODE_ENV === "production" ? "none" : "lax",
         maxAge: ACCESS_TOKEN_TTL_MS
     };
 
     const refreshCookieOptions = {
         httpOnly: true,
-        secure: process.env.NODE_ENV === "production",
-        sameSite: process.env.NODE_ENV === "production"
-            ? "none"
-            : "lax",
+        secure: process.env.NODE_ENV === "production" ? true : false,
+        sameSite: process.env.NODE_ENV === "production" ? "none" : "lax",
         maxAge: REFRESH_TOKEN_TTL_MS
     };
 
@@ -829,13 +825,13 @@ class authController {
         // ─────────────── Cookie Options ───────────────
         const accessCookieOptions = {
             httpOnly: true,
-            secure: process.env.NODE_ENV === "production",
+            secure: process.env.NODE_ENV === "production" ? true : false,
             sameSite: process.env.NODE_ENV === "production" ? "none" : "lax",   
             maxAge: ACCESS_TOKEN_TTL_MS
         };
         const refreshCookieOptions = {
             httpOnly: true,
-            secure: process.env.NODE_ENV === "production",
+            secure: process.env.NODE_ENV === "production" ? true : false,
             sameSite: process.env.NODE_ENV === "production" ? "none" : "lax",
             maxAge: REFRESH_TOKEN_TTL_MS
         };
@@ -958,13 +954,13 @@ class authController {
         // ─────────────── Cookie Options ───────────────
         const accessCookieOptions = {
             httpOnly: true,
-            secure: process.env.NODE_ENV === "production",
+            secure: process.env.NODE_ENV === "production" ? true : false,
             sameSite: process.env.NODE_ENV === "production" ? "none" : "lax",
             maxAge: ACCESS_TOKEN_TTL_MS
         };
         const refreshCookieOptions = {
             httpOnly: true,
-            secure: process.env.NODE_ENV === "production",
+            secure: process.env.NODE_ENV === "production" ? true : false,
             sameSite: process.env.NODE_ENV === "production" ? "none" : "lax",
             maxAge: REFRESH_TOKEN_TTL_MS
         };
@@ -1087,7 +1083,7 @@ class authController {
     // Cookies
     const accessCookieOptions = {
         httpOnly: true,
-        secure: process.env.NODE_ENV === "production",
+        secure: process.env.NODE_ENV === "production" ? true : false,
         sameSite: process.env.NODE_ENV === "production"
             ? "none"
             : "lax",
@@ -1096,7 +1092,7 @@ class authController {
 
     const refreshCookieOptions = {
         httpOnly: true,
-        secure: process.env.NODE_ENV === "production",
+        secure: process.env.NODE_ENV === "production" ? true : false,
         sameSite: process.env.NODE_ENV === "production"
             ? "none"
             : "lax",
@@ -1144,7 +1140,7 @@ class authController {
 
         const options = {
             httpOnly: true,
-            secure: process.env.NODE_ENV === "production",
+            secure: process.env.NODE_ENV === "production" ? true : false,
             sameSite: process.env.NODE_ENV === "production" ? "none" : "lax"
         };
 

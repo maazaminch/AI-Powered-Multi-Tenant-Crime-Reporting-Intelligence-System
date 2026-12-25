@@ -1,7 +1,7 @@
 import express from "express";
 import cors from "cors";
 import helmet from "helmet";
-import rateLimit from "express-rate-limit";
+// import rateLimit from "express-rate-limit";
 
 import errorHandler from "./src/middlewares/errorHandler.middleware.js";
 import cookieParser from 'cookie-parser'
@@ -39,6 +39,7 @@ app.use(helmet({
   crossOriginEmbedderPolicy: false
 }));
 
+app.set("trust proxy", 1);
 
 app.use(cors({ 
   origin: process.env.CORS_ORIGIN,
@@ -54,7 +55,7 @@ app.use(cookieParser())
 //   windowMs: 15 * 60 * 1000,
 //   max: 1000
 // });
-app.use(generalLimiter);
+// app.use(generalLimiter);
 
 
 

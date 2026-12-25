@@ -18,11 +18,11 @@ if (!process.env.CLOUDINARY_CLOUD_NAME || !process.env.CLOUDINARY_API_KEY || !pr
 }
 
 
+
 const server = http.createServer(app);
 
 const io = new Server(server, {
   cors: {
-    // origin: '*', // allow your frontend URL /local
     origin: process.env.CORS_ORIGIN,
     methods: ['GET','POST'],
     credentials: true  //production
