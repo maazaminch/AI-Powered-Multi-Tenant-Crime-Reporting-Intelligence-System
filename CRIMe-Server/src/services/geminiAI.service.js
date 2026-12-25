@@ -42,7 +42,7 @@ class geminiAIService {
         try {
 
             const prompt = `
-You are an AI assistant for a Crime Reporting System.
+You are an AI assistant for a Crime Reporting Syprocess.env.GEMINI_MODELstem.
 
 Analyze the crime report below.
 
